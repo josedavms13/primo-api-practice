@@ -44,6 +44,24 @@ app.get('/todos/:id', asyncHandler(async (req, res) => {
   res.json(todo);
 }));
 
+app.get('/todos/:id/details', asyncHandler(async (req, res) => {
+  const id = Number(req.params.id);
+  const db = await readDb();
+  const todo = db.todos.find((item) => item.id === id);
+
+  if (!todo) {
+    return res.status(404).json({ error: 'Todo not found' });
+  }
+
+  res.json({
+    todo,
+    meta: {
+      source: 'db.json',
+      type: 'document'
+    }
+  });
+}));
+
 app.post('/todos', asyncHandler(async (req, res) => {
   const { title, completed = false } = req.body;
 

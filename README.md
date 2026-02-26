@@ -9,13 +9,14 @@ npm install
 npm start
 ```
 
-Server runs at `http://localhost:3000`.
+Server runs at `http://localhost:7400`.
 
 ## Endpoints
 
 - `GET /health`
 - `GET /todos`
 - `GET /todos/:id`
+- `GET /todos/:id/details`
 - `POST /todos`
 - `PUT /todos/:id`
 - `PATCH /todos/:id`
