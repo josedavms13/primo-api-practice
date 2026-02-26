@@ -1,0 +1,15 @@
+{
+  "nextId": 4,
+  "todos": [
+    {
+      "id": 1,
+      "title": "Set up API",
+      "completed": true
+    },
+    {
+      "id": 2,
+      "title": "Test endpoints",
+      "completed": false
+    }
+  ]
+}
